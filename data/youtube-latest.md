@@ -1,135 +1,147 @@
 # YouTube digest: AI in architecture
-Generated 2026-12-07 00:12 UTC. Covers uploads since 2026-11-29.
+Generated 2026-12-14 07:52 UTC. Covers uploads since 2026-12-06.
 Numbers come from the YouTube Data API at generation time.
 
 ## New videos from followed channels
 
+### Show It Better
+- **The Best Architecture Images of 2026** (Show It Better, 2026-12-09) - 31,470 views, 508 likes, 15 comments
+  https://www.youtube.com/watch?v=dDAu2BD2H4U
+  Find out more about the winners here: Courses: Resources: My Current PC Setup: HP Z6 G5 A Workstation Desktop PC: AMD Procesador Ryzen™ Threadripper™ PRO 7985WX NVIDIA RTX 6000 Ada Generation: Monitor
+
+
+### The Architecture Grind
+- **From AI to 3D | A New AI-Powered Design Workflow with D5 Arco** (The Architecture Grind, 2026-12-08) - 18,830 views, 203 likes, 15 comments
+  https://www.youtube.com/watch?v=-N43fagTnF8
+  Click here to get D5: More about D5 Arco: 🔗 Build AI systems that free up time for design: Learn how to create realistic renderings in D5 by balancing high-quality visuals with the speed of real-time 
+
+- **GPT 6.3 Astra Forever changed Architecture** (The Architecture Grind, 2026-12-12) - 15,252 views, 111 likes, 10 comments
+  https://www.youtube.com/watch?v=oS0nOYtIg6Q
+  Save 10hr+ a week integrating AI into your Architecture Workflow:
+
+- **I create an Interactive Architecture Walkthrough using AI - Does it actually work?** (The Architecture Grind, 2026-12-10) - 14,852 views, 234 likes, 24 comments
+  https://www.youtube.com/watch?v=iLsTTLKo8wI
+  Create your own walkthrough using Higgsfield: ------------------------------------------------- Get my skill and workflows for architects using AI: Many architects are misled by the promise of instant
+
+
 ### ArchiTech Network
-- **Gary McLuskey: How AI Could Help Architects Take Back Control | Greystar & Giraffe | ATN Summit 2026** (ArchiTech Network, 2026-11-29) - 2,303 views, 14 likes, 5 comments
-  https://www.youtube.com/watch?v=EWEIR-MrgBQ
-  Could AI help architects regain control of the development process? In this talk from ATN Summit 2026, Gary McLuskey, Global Design Director at Greystar and Board Director at Giraffe, offers a develop
-
-- **Archi-Tech Talk E19: REOPE: Building Tools for the World's Most Famous Architects** (ArchiTech Network, 2026-12-04) - 0 views, 1 likes, 0 comments
+- **Archi-Tech Talk E19: REOPE: Building Tools for the World's Most Famous Architects** (ArchiTech Network, 2026-12-11) - 2,006 views, 35 likes, 0 comments
   https://www.youtube.com/watch?v=m0S3gbcyVx0
-  Thanks for joining our exclusive live broadcast. Feel free to share your questions and interact with other participants in the chat.
+  In this episode of Archi-Tech Talks Live, we're joined by Joachim Viktil, CEO of REOPE, a team of architects, engineers and software developers building bespoke digital tools for some of the world's l
 
-
-### Melos Azemi
-- **Is This the End of Traditional Rendering? | MyArchitectAI** (Melos Azemi, 2026-12-03) - 1,062 views, 10 likes, 0 comments
-  https://www.youtube.com/watch?v=uvfQlMTu-eI
-  Get 25% discount on all MyArchitectAI plans, the Black Friday special offer ends on Friday 4th Dec.:
-
-- **Tracing an old floor plan by hand can take hours of repetitive work. With Synaps, I can automate tha** (Melos Azemi, 2026-12-01) - 944 views, 8 likes, 0 comments
-  https://www.youtube.com/watch?v=JIK05ZdtGdI
-  Tracing an old floor plan by hand can take hours of repetitive work. With Synaps, I can automate that process and get straight to developing the design. I upload a scan, a photo, or a hand-drawn plan,
-
-- **"Can we just move this wall?" Six words from a client that used to cost me a whole afternoon. In CAD** (Melos Azemi, 2026-12-02) - 909 views, 7 likes, 1 comments
-  https://www.youtube.com/watch?v=n3Azq9XbG_s
-  "Can we just move this wall?" Six words from a client that used to cost me a whole afternoon. In CAD, one wall means fixing the plan, the section, and the elevation by hand, and hoping I didn't miss a
-
-- **Apartment Renovation in Synaps (real project workflow)** (Melos Azemi, 2026-12-03) - 815 views, 9 likes, 0 comments
-  https://www.youtube.com/watch?v=7hLjMh2RmxY
-  Try Synaps for free:
-
-- **Understanding the site is where every good project starts, but setting it up usually takes hours. Wi** (Melos Azemi, 2026-12-01) - 799 views, 10 likes, 0 comments
-  https://www.youtube.com/watch?v=biVpCs3LVmA
-  Understanding the site is where every good project starts, but setting it up usually takes hours. With Synaps, I can place my design on a real site in minutes and see how it fits. I pick the location,
+- **Thomas Rowntree: Building a Personal Brand in Architecture | ATN Infleuncer Day 2026** (ArchiTech Network, 2026-12-13) - 679 views, 8 likes, 0 comments
+  https://www.youtube.com/watch?v=AcIQncSuVTA
+  How do you build a personal brand and stand out in the world of architecture? In this talk from ATN Influencer Day 2026, Thomas Rowntree, founder of Tom Row Studios and author of Architectural Influen
 
 
 ### Urban Decoders
-- **Architects: This Is The GIS Workflow You've Been Waiting For** (Urban Decoders, 2026-12-05) - 1,834 views, 30 likes, 1 comments
-  https://www.youtube.com/watch?v=csJxr4uz_f8
-  Use QGIS MCP to automate your site analysis workflows. Generate precise sitemaps and analyze open data using simple prompts. This tutorial demonstrates how to leverage Claude AI to handle complex GIS 
+- **Nano Banana 3 Is Finally Here: Photoshop Is In Trouble! FULL Guide** (Urban Decoders, 2026-12-13) - 9,837 views, 190 likes, 5 comments
+  https://www.youtube.com/watch?v=3rR3qt7I0pw
+  Use Nano to automate image generation and editing tasks. This tool simplifies object removal and 3D model creation from images. This demonstration covers how to leverage the Nano image generation plat
 
-- **I Tested AI for Architectural Animation - This is Getting Serious** (Urban Decoders, 2026-12-03) - 1,110 views, 14 likes, 0 comments
-  https://www.youtube.com/watch?v=GFcgerXVnvU
-  Use Blender and Runway MCP to detail architectural models and generate animations. Streamline your design workflow with AI. This demonstration shows how to take a basic museum shell and use AI to comp
+
+### renderdrop
+- **I Tested Nano Banana 3 for ARCHITECTURE. It's Unreal.** (renderdrop, 2026-12-10) - 55,168 views, 1,002 likes, 46 comments
+  https://www.youtube.com/watch?v=CuHqBJzaA74
+  Nano Banana 3 is Google's new image model, and it finally lets you edit a picture the way architects think: one object at a time. I ran it through 33 real-world tests for architecture and interior des
+
+- **Why nobody sits in the middle of a plaza  #architecture #urbandesign** (renderdrop, 2026-12-13) - 1,609 views, 12 likes, 1 comments
+  https://www.youtube.com/watch?v=nCO50rBLw6o
+  Why nobody sits in the middle of a plaza: the edge effect, one of the oldest observations in urban design and public space. The urbanist William H. Whyte filmed New York's plazas for years and found: 
 
 
 ### Danny Loza (aiforarchitect)
-- **Connect ChatGPT & Claude to Archicad! MCP Installation Made Easy** (Danny Loza, 2026-12-03) - 227 views, 2 likes, 0 comments
-  https://www.youtube.com/watch?v=dLty_uJzC0I
-  One of the biggest obstacles preventing architects from using AI with their BIM software isn't the AI itself. It's getting everything connected. After spending an hour and a half troubleshooting MCP i
+- **How to Install Tapir MCP in Archicad 29 | Windows & Mac Setup** (Danny Loza, 2026-12-08) - 265 views, 2 likes, 0 comments
+  https://www.youtube.com/watch?v=-hl0Zxev5Bg
+  It's time to connect Archicad using the Tapir add-on. In this step, we'll walk through the easy installation process using the official GitHub repository, where you can download the correct version of
 
-- **The New Way to Use Archicad with Claude | Useful case studies for Architects** (Danny Loza, 2026-12-05) - 215 views, 4 likes, 1 comments
-  https://www.youtube.com/watch?v=RIAsKAWmO14
-  Stop spending hours on repetitive BIM documentation. In this video, I walk through my real-world workflow for connecting Claude AI to ArchiCAD using Tapir MCP to automate daily production tasks—includ
-
-- **AI Rendering Isn't Perfect — Here's How I Fix It in Photoshop** (Danny Loza, 2026-12-02) - 154 views, 1 likes, 0 comments
-  https://www.youtube.com/watch?v=TpD8fzuGSMU
-  AI can get you incredibly close to a photorealistic architectural render, but getting the final result right takes more than just generating an image. In this video, I walk through my AI-assisted post
-
-- **Why AI Renders Lose Detail (And Why Upscaling Doesn't Fix Everything)** (Danny Loza, 2026-12-02) - 65 views, 0 likes, 0 comments
-  https://www.youtube.com/watch?v=aen110nlNxU
-  AI can produce incredible architectural visuals, but zoom in and you'll start noticing something different: pixelation, distorted details, loss of sharpness, and inconsistencies. In this video, I expl
-
-- **How to Connect Codex to Archicad Using Tapir MCP** (Danny Loza, 2026-12-06) - 5 views, 0 likes, 0 comments
+- **How to Connect Codex to Archicad Using Tapir MCP** (Danny Loza, 2026-12-06) - 178 views, 2 likes, 0 comments
   https://www.youtube.com/watch?v=S_IIOtr2ntQ
   In this step, we verify the integration between OpenAI Codex, Archicad, and Tapir MCP. You'll learn how to: - Configure the connection settings so Codex can recognize Tapir. - Save the necessary conne
 
+- **How to Verify UBI Installation for AI + Archicad | Codex, Claude & Tapir MCP** (Danny Loza, 2026-12-07) - 123 views, 0 likes, 0 comments
+  https://www.youtube.com/watch?v=Uo016QdhXVQ
+  Before connecting AI assistants to Archicad, you need to make sure the supporting tools and scripts are properly installed. In this step, we verify UBI and UBX, the supporting components that help man
+
 
 ### Nuno Silva
-- **Lumion Collections: The Fastest Way to Add Vegetation** (Nuno Silva, 2026-12-02) - 2,744 views, 37 likes, 1 comments
-  https://www.youtube.com/watch?v=k4a3AjlR5MA
-  In this video, I show you how to build a Lumion garden once, save it as a collection and a group, and drop it into any project in one click. We'll sort the vegetation by region and season and use Area
+- **Nano Banana 3 is INSANE for Architecture! 5 NEW Ways to Use It!** (Nuno Silva, 2026-12-10) - 50,959 views, 800 likes, 89 comments
+  https://www.youtube.com/watch?v=b0MeGx2R_NY
+  I put Nano Banana 3 to the test using a 3D model. I explore how it handles consistent views of the same project, close-ups, aerial shots, lighting and seasonal changes, text rendering, moodboards, and
+
+- **How I Changed This RENDER in 2 Minutes with Kling AI!** (Nuno Silva, 2026-12-07) - 11,181 views, 47 likes, 9 comments
+  https://www.youtube.com/watch?v=pPdwl-f2Ej4
+  Editing your architectural visualization is faster with Kling AI. See how I update a complete render in just 30 seconds. ➡️ Try Kling 4 Image: • Best PBR Materials: • Free Resources: This workflow is 
 
 
 ## Discovery: most-viewed new videos per search
 
 ### Search: AI for architects
-- **Claude Just KILLED Architects 🤯** (Abhijay Arora, 2026-12-02) - 257,205 views, 5,007 likes, 221 comments
-  https://www.youtube.com/watch?v=ZuITVAegdl0
-  Claude can turn a photo of any floor plan into a 3D house you can walk through 🤯 Subscribe and comment “X” and I'll send you the complete setup guide!
+- **Claude Just Killed Architects!** (Abhijay Arora, 2026-12-07) - 507,700 views, 8,515 likes, 128 comments
+  https://www.youtube.com/watch?v=6UZppHKSv5s
+  Here’s how I turned a floor plan into a 3D walkthrough with Claude 👇 Resource : 1️⃣ Build the 3D house Upload a photo of your floor plan to Claude. 💬 “Turn this floor plan into an interactive 3D house
 
-- **Why Do You Need an Experience Architect? | The Scoop with TP** (TP Group , 2026-11-30) - 279,766 views, 3 likes, 0 comments
-  https://www.youtube.com/watch?v=bBd4CoDzCNg
-  From Web Summit in Lisbon, Pedro Gonçalves, Chief Information Officer at TP in EMEA and APAC, shares the customer service insights that stood out to him. A live AI demonstration and the overnight buil
+- **"HOLY SH*T":  Architects FLEE after Trump demands they renovate Lincoln Memorial based on AI slop** (MeidasTouch, 2026-12-12) - 274,697 views, 20,370 likes, 1,226 comments
+  https://www.youtube.com/watch?v=mNPzk_lV7Go
+  Order the new book from MeidasTouch, WTF America?!: The Way Out of This Hell and Back to Democracy, today: Visit for more! Remember to subscribe to ALL the MeidasTouch Network Podcasts: MeidasTouch re
 
-- **Claude just killed architects** (Maverick Maltin | ChatGPT, Claude, & AI, 2026-11-29) - 211,136 views, 4,621 likes, 435 comments
-  https://www.youtube.com/watch?v=iutHfK8rf2c
-  Claude just killed architects. You can now take a photo of any floor plan, even one you sketched on a napkin, and Claude turns it into a full 3D house you can actually walk through. #Claude #AI #Archi
+- **Watch This Before Building Your House! This AI Could Save You Lakhs ✅** (Vipul Maran | AI Ka Thekedaar, 2026-12-08) - 226,520 views, 10,213 likes, 363 comments
+  https://www.youtube.com/watch?v=Kc3zbcMs-c4
+  Planning to build a new house in 2026? This amazing AI home design tool could save you lakhs of rupees by helping you avoid costly construction and interior design mistakes. Convert your 2D floor plan
 
-- **Claude turns a floor plan into a 3D house 🏠 #claude #aitools #3d #architecture** (Daniel Pham, 2026-12-01) - 197,083 views, 2,368 likes, 293 comments
-  https://www.youtube.com/watch?v=xZB0vvSePMk
+- **Arriving with D5 3.2 | Meet D5 Arco, your AI Design Partner** (D5 Official, 2026-12-08) - 79,872 views, 419 likes, 28 comments
+  https://www.youtube.com/watch?v=9rzOaZ-eW-k
+  Meet D5 Arco, your AI Design Partner | Arriving with D5 3.2 Explore D5 Arco: Most AI Tools hand you one image. Then what? What if AI could move your entire design workflow forward? Explore ideas, comp
 
-- **If you don’t hire an architect and let AI design your house..this is what you’ll get 🤣🏠#aidesign #yt** (itsjyotisinghyt, 2026-11-30) - 13,060 views, 82 likes, 0 comments
-  https://www.youtube.com/watch?v=QiKwYpogIbI
-  If you don’t hire an architect and let AI design your house… this is what you’ll get 🤣🏠 AI can generate beautiful-looking designs in seconds, but designing a real home is more than just making it look
+- **Two Architecture Firms Quit Trump's Lincoln Promenade After AI Images** (America First News, 2026-12-13) - 44,106 views, 1,269 likes, 62 comments
+  https://www.youtube.com/watch?v=ulAG6PJ5Sz4
+  Two architecture firms have backed away from designing President Donald Trump's proposed promenade at the Lincoln Memorial after he shared AI-generated images of the project on Truth Social, CNN repor
 
 
 ### Search: Claude for architects
-- **I Built an AI Prompt Library for Architects: Here's How It Works** (LandSpace Architecture, 2026-11-29) - 14,864 views, 224 likes, 8 comments
-  https://www.youtube.com/watch?v=SYYc3Ukzm7E
-  I built an AI prompt library for architects, landscape architects and urban designers — tested prompts and skills for Nano Banana, ChatGPT and Claude. Here's how it works. 👉 Start free: 📩 Already boug
+- **CCAR-P Comic Quiz · 250 Practice Questions with Answers (2 h 45 min)** (AI Systems Decoded, 2026-12-06) - 25,623 views, 32 likes, 1 comments
+  https://www.youtube.com/watch?v=drmw95RmNVg
+  250 practice questions for the Claude Certified Architect – Professional (CCAR-P) exam, in one video (2 h 45 min). The quiz covers all 7 exam domains. The questions are in groups by topic. Practice qu
 
-- **Claude ne Architects ka kaam khatam kar diya 🤯 Pencil Plan → 3D House #claudeai #sketchup #aitools** (AI with Soura , 2026-12-03) - 9,345 views, 398 likes, 6 comments
-  https://www.youtube.com/watch?v=0DjcyiVXzWU
-  Ek pencil se bana floor plan Claude ko diya, aur Claude ne poora interactive 3D ghar bana diya: har room, furniture, interior, aur jo chaho woh change. Phir Claude ke Connectors mein Trimble SketchUp 
+- **Claude just killed architects #shorts** (ESHA | AI, 2026-12-12) - 35,372 views, 662 likes, 11 comments
+  https://www.youtube.com/watch?v=4ENnRHwY_dw
+  comment "house" for the repo! Follow to see more tests like this! #claude #architecture #floorplan #3dmodel #ai
+
+- **Claude builds a 3D house you can walk through. #claude #claudeai #sketchup #aitools #interiordesign** (Andi AI, 2026-12-07) - 22,111 views, 570 likes, 109 comments
+  https://www.youtube.com/watch?v=yUqTJXuHEuw
+
+- **Claude just killed architects** (Hugo, 2026-12-07) - 20,041 views, 372 likes, 10 comments
+  https://www.youtube.com/watch?v=x525hn-zz3g
+  A floor plan into a full walkthrough with Claude, Blender and Seedance 2.5 on Higgsfield. Try it free today. Up to 75% off a Higgsfield subscription, Cyber Monday (Nov 30) only. @higgsfield.ai Free gu
+
+- **Claude AI Turns 2D Plans Into 3D 🤯 #shorts** (Nawaz Shaikh , 2026-12-08) - 17,676 views, 770 likes, 44 comments
+  https://www.youtube.com/watch?v=tU4rDu5jWOU
+  What if you could turn a simple 2D floor plan into a realistic 3D house walkthrough using AI? In this video, I'll show you an incredible AI architecture workflow using Claude AI, Trimble SketchUp, and
 
 
 ### Search: Archicad AI
-- **How to connect any AI model to ArchiCAD in 5 minutes using MCP server (ChatGPT, Claude & More)** (Simulation Corner, 2026-12-03) - 438 views, 8 likes, 0 comments
-  https://www.youtube.com/watch?v=61pf3046vZU
-  What if you could control Archicad using ChatGPT or Claude? In this video, I'll show you how to connect AI directly to Archicad using MCP (Model Context Protocol) and turn AI into a powerful assistant
+- **Learn Archicad 30 AI Spaces in 12 Minutes** (David Tomic, 2026-12-11) - 2,032 views, 15 likes, 3 comments
+  https://www.youtube.com/watch?v=kukkThyqSrk
+  Archicad 30's AI Assistant now has Spaces. You upload your own reference documents, and it answers from those documents. I set one up with the WA Residential Design Codes, the NCC and five other docum
 
 
 ### Search: Revit AI
-- **I Made GPT-6 Astra Design IMPOSSIBLE Things - This Is Getting Scary** (Engineering Gone Wild, 2026-11-29) - 122,124 views, 1,189 likes, 159 comments
-  https://www.youtube.com/watch?v=N2ImbfkdUIw
-  📌Learn More About Jiga: 💻CAD Copilot: 🦾GPT-6 Astra: 💡Learn about Sensors: ⚙️Learn about Circuits: 🤖My Tech Channel: ⌨️My Keyboard: 📄My List of Mechanical Engineering Technical Interview Questions: 👾Jo
+- **The Old BIM is Dead** (BIM Pure, 2026-12-07) - 27,388 views, 377 likes, 43 comments
+  https://www.youtube.com/watch?v=R0tOMV2xvuQ
+  This is a recap of all the wild crazy developments we had this year in AI, AEC tech, BIM, and architecture in 2026. Read the post: Join Claude for BIM: Get BIM Pure MCP for Revit: 0:00 - The Old BIM i
 
-- **Testing a Revit Clone** (Balkan Architect, 2026-12-01) - 30,737 views, 232 likes, 54 comments
-  https://www.youtube.com/watch?v=2dZc2t0piLg
-  Get all Revit Courses: My Revit project files: In this video, we test a free, browser-based Revit alternative. We'll explore its interface, create a simple building, add walls, doors, windows, floors,
+- **Nano Banana 3 in Revit** (BIM Life, 2026-12-09) - 9,473 views, 101 likes, 4 comments
+  https://www.youtube.com/watch?v=uMMrl6hHTLk
+  Testing Google's new Nano Banana 3 directly inside Autodesk Revit using Render Tree. I compare it against my previous Nano Banana 2 render and walk through the biggest new workflows: lossless inpainti
 
-- **Open-Source Revit Clone Generates Full Designs in Under 10 Seconds — No AI, Works Offline** (Blender 3D Architect, 2026-12-02) - 11,735 views, 207 likes, 13 comments
-  https://www.youtube.com/watch?v=-myVKfKOK28
-  This free Revit clone generates full architectural designs in under 10 seconds. No AI needed. Works completely offline. I tested it on camera. Open Construction Design is a free Revit alternative with
+- **BIM AI Tools GitHub** (LandSpace Architecture, 2026-12-09) - 6,532 views, 185 likes, 12 comments
+  https://www.youtube.com/watch?v=lcb-XDOcLpA
 
-- **Claude Built a BIM Model From 2D Drawings (No Revit)** (Construction AI Accelerator, 2026-12-03) - 12,721 views, 111 likes, 7 comments
-  https://www.youtube.com/watch?v=AwkB9ZEfees
-  Join my Construction AI Accelerator to get all my templates & tech help ⤵️ I gave Claude Code a set of 2D drawings and it built a BIM model with no Revit and no other BIM software. Every wall, window 
+- **Best Cheap GPU for AI at Home** (Clyde Mendes, 2026-12-09) - 4,147 views, 123 likes, 1 comments
+  https://www.youtube.com/watch?v=ZccGY-JzLsY
+  The best cheap GPU for running AI at home in 2026 isn't the used RTX 3090 everyone recommends. On eBay, used 3090s now sell for about $1,700 (GPU Sold: $1,696 median, 247 US sales, 14 days to Dec 7, 2
 
-- **We Built Trump’s White House Ballroom in Revit Using AI 🏛️ #Revit #Architecture #AI** (Geopogo, 2026-11-29) - 2,335 views, 11 likes, 12 comments
-  https://www.youtube.com/watch?v=uELUp6NwbXs
+- **I Tried Replacing Revit with Snaptrude + Claude. Here's What Happened** (Architects and AI, 2026-12-09) - 2,391 views, 0 likes, 3 comments
+  https://www.youtube.com/watch?v=4uonLMHn2O0
+  I tested a new AI building design workflow by connecting Claude directly to Snaptrude to automate architectural modeling. Snaptrude is also far easier on the budget: its Pro plan costs $600 a year, co
 
